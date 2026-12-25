@@ -524,7 +524,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "grbn/",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -696,7 +696,7 @@
         "uuid": "f6c029e7-431b-44a0-bd90-7f7cf61b9ab9"
       }
     ],
-    "used_designators": "C25,#PWR49",
+    "used_designators": "C25,#PWR49,H1-2",
     "variants": []
   },
   "sheets": [
