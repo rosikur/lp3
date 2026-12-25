@@ -4191,6 +4191,12 @@
 		(uuid "f4ab0ebc-3ff4-4464-b12d-e78aec2cdb0c")
 	)
 	(junction
+		(at 59.69 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f5a6ed65-0617-4125-8e3d-181b70ca0427")
+	)
+	(junction
 		(at 172.72 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5191,7 +5197,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 87.63) (xy 59.69 91.44)
+			(xy 59.69 87.63) (xy 59.69 88.9)
 		)
 		(stroke
 			(width 0)
@@ -5854,6 +5860,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 90.17) (xy 50.8 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aee0fdd5-c63b-4644-a268-b03b0b9746e9")
+	)
+	(wire
+		(pts
 			(xy 171.45 43.18) (xy 194.31 43.18)
 		)
 		(stroke
@@ -5881,6 +5897,16 @@
 			(type default)
 		)
 		(uuid "b1e8d424-0e18-45aa-9e54-9d84c58f4d95")
+	)
+	(wire
+		(pts
+			(xy 59.69 88.9) (xy 59.69 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4124cb8-3d51-49db-b216-60542ed60fae")
 	)
 	(wire
 		(pts
@@ -6012,6 +6038,16 @@
 			(type default)
 		)
 		(uuid "c1a97058-50b5-4f55-9306-811f52cba2f9")
+	)
+	(wire
+		(pts
+			(xy 50.8 88.9) (xy 52.07 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1c557db-7ffc-45b4-84b6-cb3b2072db59")
 	)
 	(wire
 		(pts
@@ -11493,6 +11529,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 50.8 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8c19e4cd-9921-45ee-ac07-8dbeb18b7e49")
+		(property "Reference" "#PWR049"
+			(at 50.8 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 51.054 87.884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 50.8 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ebea42f-6dfd-442c-8fc5-461bcf3bffdc")
+		)
+		(instances
+			(project "lp3"
+				(path "/f6c029e7-431b-44a0-bd90-7f7cf61b9ab9"
+					(reference "#PWR049")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 187.96 107.95 90)
 		(unit 1)
@@ -11646,6 +11759,85 @@
 			(project "lp3"
 				(path "/f6c029e7-431b-44a0-bd90-7f7cf61b9ab9"
 					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 55.88 88.9 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9305208a-3a95-4ecc-941d-352c54634c83")
+		(property "Reference" "C25"
+			(at 52.832 84.074 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 54.356 86.106 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 59.69 87.9348 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 55.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37e9d9c9-4c05-435e-9155-52845e423d60")
+		)
+		(pin "2"
+			(uuid "9ff810b2-537c-4c3b-9d65-59d0dff839a4")
+		)
+		(instances
+			(project "lp3"
+				(path "/f6c029e7-431b-44a0-bd90-7f7cf61b9ab9"
+					(reference "C25")
 					(unit 1)
 				)
 			)
