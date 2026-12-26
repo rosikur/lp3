@@ -1,4 +1,9 @@
-.pio
+.pio/*
+!.pio/build/
+.pio/build/*
+!.pio/build/*/
+.pio/build/*/*
+!.pio/build/*/firmware.bin
 .cache
 .dummy
 .vscode/.browse.c_cpp.db*
