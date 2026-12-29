@@ -101,6 +101,6 @@ OK bye!
 |   1 | -        | Microcontroller board | ESP32-C3 SuperMini                      |     3.00 |      3.00 | estimate         | [Link](https://a.aliexpress.com/_bMYE5Gao)                     |
 |   1 | 0.91"    | OLED display          | 128x32 I2C SSD1306                      |     2.50 |      2.50 | estimate         | [Link](https://a.aliexpress.com/_bNqur700)                     |
 |   1 | -        | Battery               | LiPo 3.7V 900mAh, protected, JST PH 2.0 |     8.00 |      8.00 | estimate         | [Link](https://a.aliexpress.com/_bM24Duwg)                     |
-|   1 | -        | PCB                   | JLCPCB order                            |    13.00 |     13.00 | your price       | -                                                              |
+|   1 | -        | PCB                   | JLCPCB order                            |    42.00 |     42.00 | your price       | -                                                              |
 
-**Subtotal: $40.44**
+**Subtotal: $69.44**
