@@ -6,6 +6,8 @@ Currently, the software is very rudimentary: it makes volume and pause work. Whe
 
 For the software, I am planning to add Snake, a file selector, and lyrics, but take it with a grain of salt. It will take a couple of months for my project to get approved, ordered, and soldered, as you know. Enough chit-chat; let's do the important things.
 
+![alt text](https://user-cdn.hackclub-assets.com/01a2b7f7-fe06-7d56-8997-01a56f9de040/untitled.jpg)
+
 ## Features
 
 - Digital audio player
