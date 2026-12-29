@@ -1,27 +1,41 @@
-﻿Qty,Size,Type,Value / part,Unit USD,Total USD,Price basis,Link
-4,0603 SMD,Capacitor,100nF,0.02,0.08,estimate,https://www.tme.eu/en/katalog/?search=CL10B104KB8NNNC
-8,0603 SMD,Capacitor,1uF,0.03,0.24,estimate,https://www.tme.eu/en/katalog/?search=CL10B105KA8NNNC
-6,0603 SMD,Capacitor,2.2uF,0.05,0.30,estimate,https://www.tme.eu/en/katalog/?search=CL10B225KO8NNNC
-2,0603 SMD,Capacitor,4.7uF,0.06,0.12,estimate,https://www.tme.eu/en/katalog/?search=CL10A475KO8NNNC
-5,0603 SMD,Capacitor,10uF,0.08,0.40,estimate,https://www.tme.eu/en/katalog/?search=CL10A106KP8NNNC
-3,0603 SMD,Resistor,1.5k,0.01,0.03,estimate,https://www.tme.eu/en/katalog/?search=RC0603FR-071K5L
-1,0603 SMD,Resistor,2k (charge current),0.01,0.01,estimate,https://www.tme.eu/en/katalog/?search=RC0603FR-072KL
-1,0603 SMD,Resistor,2.2k,0.01,0.01,estimate,https://www.tme.eu/en/katalog/?search=RC0603FR-072K2L
-3,0603 SMD,Resistor,4.7k,0.01,0.03,estimate,https://www.tme.eu/en/katalog/?search=RC0603FR-074K7L
-9,0603 SMD,Resistor,10k,0.01,0.09,estimate,https://www.tme.eu/en/katalog/?search=RC0603FR-0710KL
-1,0603 SMD,Resistor,22k,0.01,0.01,estimate,https://www.tme.eu/en/katalog/?search=RC0603FR-0722KL
-1,0603 SMD,Resistor,100k,0.01,0.01,estimate,https://www.tme.eu/en/katalog/?search=RC0603FR-07100KL
-2,0805 SMD,LED,any colour,0.10,0.20,estimate,https://www.tme.eu/en/katalog/?search=LED%200805
-1,-,Charger IC,BQ24074,2.86,2.86,"TME (RGTT, 1 pc)",https://www.tme.eu/en/katalog/?search=BQ24074RGTT
-1,-,DAC IC,PCM5102A,3.50,3.50,estimate,https://www.tme.eu/en/katalog/?search=PCM5102APWR
-1,-,Headphone amp IC,TPA6132A2,2.00,2.00,estimate,https://www.tme.eu/en/katalog/?search=TPA6132A2RTER
-1,-,3.3V regulator,AP2112K-3.3,0.40,0.40,estimate,https://www.tme.eu/en/katalog/?search=AP2112K-3.3TRG1
-1,-,microSD socket,Molex 47219-2001,2.00,2.00,estimate,https://www.tme.eu/en/katalog/?search=47219-2001
-1,-,3.5mm jack,PJ-320D-4A,0.50,0.50,estimate,https://a.aliexpress.com/_bMjBiY6C
-1,-,Battery connector,JST PH 2-pin angled,0.15,0.15,estimate,https://www.tme.eu/en/katalog/?search=S2B-PH-K-S
-5,-,Push button,PTS810,0.20,1.00,estimate,https://www.tme.eu/en/katalog/?search=PTS810
-1,-,Microcontroller board,ESP32-C3 SuperMini,3.00,3.00,estimate,https://a.aliexpress.com/_bMYE5Gao
-1,"0.91""",OLED display,128x32 I2C SSD1306,2.50,2.50,estimate,https://a.aliexpress.com/_bNqur700
-1,-,Battery,"LiPo 3.7V 900mAh, protected, JST PH 2.0",8.00,8.00,estimate,https://a.aliexpress.com/_bM24Duwg
-1,-,PCB,JLCPCB order,42.00,42.00,your price,
-,,,Subtotal,,69.44,,
+﻿Qty ordered,Size,Type,Value / part,Unit USD,Total USD,Note,Link
+100,0603 SMD,Capacitor,100nF,0.039,3.94,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=0603B104J500CT
+100,0603 SMD,Capacitor,1uF 6.3V,0.040,3.97,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=CL10A105KQ8NNNC
+100,0603 SMD,Capacitor,2.2uF,0.042,4.22,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=CC0603KRX5R6BB225
+100,0603 SMD,Capacitor,4.7uF,0.044,4.38,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=LMK107BJ475KA-T
+50,0603 SMD,Capacitor,10uF,0.132,6.59,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=CL10A106KP8NNNC
+250,0603 SMD,Resistor,1.5k,0.005,1.27,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=WR06X1501FTL
+100,0603 SMD,Resistor,2k,0.020,1.96,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=ERJ3EKF2001V
+100,0603 SMD,Resistor,2.2k,0.004,0.45,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=WR06X2201FTL
+100,0603 SMD,Resistor,4.7k,0.019,1.87,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=ERJ3EKF4701V
+300,0603 SMD,Resistor,10k,0.010,2.96,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=ERJ3EKF1002V
+500,0603 SMD,Resistor,22k,0.003,1.49,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=WR06X2202FTL
+100,0603 SMD,Resistor,100k,0.009,0.92,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=ERJ3EKF1003V
+10,0805 SMD,LED,Green,0.088,0.88,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=OF-SMD2012G
+10,0805 SMD,LED,Red,0.073,0.73,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=OF-SMD2012R
+2,-,Charger IC,BQ24075RGTT,3.873,7.75,TME incl. 19% VAT - WRONG PART: design uses BQ24074,https://www.tme.eu/en/katalog/?search=BQ24075RGTT
+25,-,3.3V regulator,AP2112K-3.3,0.176,4.40,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=AP2112K-3.3TRG1
+3,-,microSD socket,Molex 47219-2001,1.897,5.69,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=MX-47219-2001
+25,-,Push button,PTS810,0.496,12.41,TME incl. 19% VAT,https://www.tme.eu/en/katalog/?search=PTS810SJM250SMTRLF
+1,-,Shipping,TME transport,10.058,10.06,TME incl. 19% VAT,
+1,-,Rounding,TME currency rounding,,-0.01,,
+1,-,Battery,LiPo 3.7V 900mAh 703040 (4-pack),12.85,12.85,AliExpress,
+2,-,Microcontroller board,ESP32-C3 SuperMini,3.69,7.38,AliExpress,
+2,-,OLED display,128x32 I2C,2.58,5.16,AliExpress,
+1,-,Audio jack,3.5mm (PJ-320D type),5.53,5.53,AliExpress,
+1,-,Shipping,AliExpress battery shipping,11.10,11.10,AliExpress,
+1,-,Import charges,AliExpress estimate,18.66,18.66,AliExpress,
+1,-,Discount,AliExpress coins,-0.43,-0.43,AliExpress,
+5,-,PCB,JLCPCB prototype (5 pcs),2.60,13.00,JLCPCB,
+1,-,Stencil,JLCPCB SMT stencil,7.22,7.22,JLCPCB,
+1,-,Shipping,JLCPCB estimate,22.04,22.04,JLCPCB,
+1,-,DAC IC,PCM5102APWR,3.50,3.50,NOT ORDERED YET - estimate,
+1,-,Headphone amp IC,TPA6132A2RTER,2.00,2.00,NOT ORDERED YET - estimate,
+1,-,Battery connector,JST S2B-PH-K-S,0.15,0.15,NOT ORDERED YET - estimate,
+,,,TME total,,75.93,,
+,,,AliExpress total,,60.25,,
+,,,JLCPCB total,,42.26,,
+,,,Carts total,,178.44,,
+,,,Not ordered yet (estimate),,5.65,,
+,,,GRAND TOTAL,,184.09,,
+,,,EUR to USD rate used,,1.07,approximate,
