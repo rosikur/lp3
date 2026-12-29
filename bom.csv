@@ -1,25 +1,27 @@
-"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
-1;"C1, C3, C9, C15, C16, C25";"C_0603_1608Metric_Pad1.08x0.95mm_HandSolder";6;"2.2uF";;;
-2;"C2, C5, C6, C7, C8, C20, C23, C24";"C_0603_1608Metric_Pad1.08x0.95mm_HandSolder";8;"1uF";;;
-3;"C4, C19";"C_0603_1608Metric_Pad1.08x0.95mm_HandSolder";2;"4.7uF";;;
-4;"C10, C12, C17";"C_0603_1608Metric_Pad1.08x0.95mm_HandSolder";3;"0.1uF";;;
-5;"C11, C13, C14, C18, C22";"C_0603_1608Metric_Pad1.08x0.95mm_HandSolder";5;"10uF";;;
-6;"C21";"C_0603_1608Metric_Pad1.08x0.95mm_HandSolder";1;"100nF";;;
-7;"D1, D2";"LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder";2;"LED";;;
-8;"J1";"microSD_HC_Molex_47219-2001";1;"Micro_SD_Card";;;
-9;"J2";"Jack_3.5mm_KoreanHropartsElec_PJ-320D-4A_Horizontal";1;"AudioJack3";;;
-10;"J3";"JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal";1;"Conn_01x02_Pin";;;
-11;"R1, R2, R17";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";3;"4.7kR";;;
-12;"R3, R7, R10, R11, R12, R13, R14, R15, R18";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";9;"10kR";;;
-13;"R4";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";1;"100kR";;;
-14;"R5, R6, R9";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";3;"1.5kR";;;
-15;"R8";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";1;"8.87kR";;;
-16;"R16";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";1;"2.2kR";;;
-17;"R19";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";1;"22kR";;;
-18;"SW1, SW2, SW3, SW4, SW5";"SW_SPST_PTS810";5;"SW_Push";;;
-19;"U1";"ER_OLEDM0.91_1x-I2C";1;"ER_OLEDM0.91_1x-I2C";;;
-20;"U2";"VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias";1;"BQ24074RGT";;;
-21;"U3";"TSSOP-20_4.4x6.5mm_P0.65mm";1;"PCM5102A";;;
-22;"U4";"WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias";1;"TPA6132A2RTE";;;
-23;"U5";"MODULE_ESP32-C3_SUPERMINI_TH";1;"ESP32-C3_SUPERMINI_TH";;;
-24;"U6";"SOT-23-5_HandSoldering";1;"AP2112K-3.3";;;
+﻿Qty,Size,Type,Value / part,Unit USD,Total USD,Price basis,Link
+4,0603 SMD,Capacitor,100nF,0.02,0.08,estimate,https://www.tme.eu/en/katalog/?search=CL10B104KB8NNNC
+8,0603 SMD,Capacitor,1uF,0.03,0.24,estimate,https://www.tme.eu/en/katalog/?search=CL10B105KA8NNNC
+6,0603 SMD,Capacitor,2.2uF,0.05,0.30,estimate,https://www.tme.eu/en/katalog/?search=CL10B225KO8NNNC
+2,0603 SMD,Capacitor,4.7uF,0.06,0.12,estimate,https://www.tme.eu/en/katalog/?search=CL10A475KO8NNNC
+5,0603 SMD,Capacitor,10uF,0.08,0.40,estimate,https://www.tme.eu/en/katalog/?search=CL10A106KP8NNNC
+3,0603 SMD,Resistor,1.5k,0.01,0.03,estimate,https://www.tme.eu/en/katalog/?search=RC0603FR-071K5L
+1,0603 SMD,Resistor,2k (charge current),0.01,0.01,estimate,https://www.tme.eu/en/katalog/?search=RC0603FR-072KL
+1,0603 SMD,Resistor,2.2k,0.01,0.01,estimate,https://www.tme.eu/en/katalog/?search=RC0603FR-072K2L
+3,0603 SMD,Resistor,4.7k,0.01,0.03,estimate,https://www.tme.eu/en/katalog/?search=RC0603FR-074K7L
+9,0603 SMD,Resistor,10k,0.01,0.09,estimate,https://www.tme.eu/en/katalog/?search=RC0603FR-0710KL
+1,0603 SMD,Resistor,22k,0.01,0.01,estimate,https://www.tme.eu/en/katalog/?search=RC0603FR-0722KL
+1,0603 SMD,Resistor,100k,0.01,0.01,estimate,https://www.tme.eu/en/katalog/?search=RC0603FR-07100KL
+2,0805 SMD,LED,any colour,0.10,0.20,estimate,https://www.tme.eu/en/katalog/?search=LED%200805
+1,-,Charger IC,BQ24074,2.86,2.86,"TME (RGTT, 1 pc)",https://www.tme.eu/en/katalog/?search=BQ24074RGTT
+1,-,DAC IC,PCM5102A,3.50,3.50,estimate,https://www.tme.eu/en/katalog/?search=PCM5102APWR
+1,-,Headphone amp IC,TPA6132A2,2.00,2.00,estimate,https://www.tme.eu/en/katalog/?search=TPA6132A2RTER
+1,-,3.3V regulator,AP2112K-3.3,0.40,0.40,estimate,https://www.tme.eu/en/katalog/?search=AP2112K-3.3TRG1
+1,-,microSD socket,Molex 47219-2001,2.00,2.00,estimate,https://www.tme.eu/en/katalog/?search=47219-2001
+1,-,3.5mm jack,PJ-320D-4A,0.50,0.50,estimate,https://a.aliexpress.com/_bMjBiY6C
+1,-,Battery connector,JST PH 2-pin angled,0.15,0.15,estimate,https://www.tme.eu/en/katalog/?search=S2B-PH-K-S
+5,-,Push button,PTS810,0.20,1.00,estimate,https://www.tme.eu/en/katalog/?search=PTS810
+1,-,Microcontroller board,ESP32-C3 SuperMini,3.00,3.00,estimate,https://a.aliexpress.com/_bMYE5Gao
+1,"0.91""",OLED display,128x32 I2C SSD1306,2.50,2.50,estimate,https://a.aliexpress.com/_bNqur700
+1,-,Battery,"LiPo 3.7V 900mAh, protected, JST PH 2.0",8.00,8.00,estimate,https://a.aliexpress.com/_bM24Duwg
+1,-,PCB,JLCPCB order,13.00,13.00,your price,
+,,,Subtotal,,40.44,,
