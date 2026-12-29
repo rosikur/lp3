@@ -42,7 +42,13 @@ I have added the PCB render file so that you can make your own, as engineering i
 To put everything together, take some M3 bolts and nuts and make it snug.
 Have fun with your new digital audio player.
 
+## AI Declaration
+
+Claude Sonnet 5.5 & 5.6 were used in double checking my Schematic. It also has helped me in creating the firmware. The design in the Software was created by myself. It has also helped in creating the BOM.
+
 For the nerds like me:
+
+[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/rosikur/lp3/blob/main/pcb/lp3.kicad_pcb)
 
 ## My Experience Making This
 
@@ -67,32 +73,32 @@ OK bye!
 
 # Bill of Materials
 
-| Qty | Size | Type | Value / part | Unit USD | Total USD | Price basis | Link |
-| ---: | --- | --- | --- | ---: | ---: | --- | --- |
-| 4 | 0603 SMD | Capacitor | 100nF | 0.02 | 0.08 | estimate | [Link](https://www.tme.eu/en/katalog/?search=CL10B104KB8NNNC) |
-| 8 | 0603 SMD | Capacitor | 1uF | 0.03 | 0.24 | estimate | [Link](https://www.tme.eu/en/katalog/?search=CL10B105KA8NNNC) |
-| 6 | 0603 SMD | Capacitor | 2.2uF | 0.05 | 0.30 | estimate | [Link](https://www.tme.eu/en/katalog/?search=CL10B225KO8NNNC) |
-| 2 | 0603 SMD | Capacitor | 4.7uF | 0.06 | 0.12 | estimate | [Link](https://www.tme.eu/en/katalog/?search=CL10A475KO8NNNC) |
-| 5 | 0603 SMD | Capacitor | 10uF | 0.08 | 0.40 | estimate | [Link](https://www.tme.eu/en/katalog/?search=CL10A106KP8NNNC) |
-| 3 | 0603 SMD | Resistor | 1.5k | 0.01 | 0.03 | estimate | [Link](https://www.tme.eu/en/katalog/?search=RC0603FR-071K5L) |
-| 1 | 0603 SMD | Resistor | 2k (charge current) | 0.01 | 0.01 | estimate | [Link](https://www.tme.eu/en/katalog/?search=RC0603FR-072KL) |
-| 1 | 0603 SMD | Resistor | 2.2k | 0.01 | 0.01 | estimate | [Link](https://www.tme.eu/en/katalog/?search=RC0603FR-072K2L) |
-| 3 | 0603 SMD | Resistor | 4.7k | 0.01 | 0.03 | estimate | [Link](https://www.tme.eu/en/katalog/?search=RC0603FR-074K7L) |
-| 9 | 0603 SMD | Resistor | 10k | 0.01 | 0.09 | estimate | [Link](https://www.tme.eu/en/katalog/?search=RC0603FR-0710KL) |
-| 1 | 0603 SMD | Resistor | 22k | 0.01 | 0.01 | estimate | [Link](https://www.tme.eu/en/katalog/?search=RC0603FR-0722KL) |
-| 1 | 0603 SMD | Resistor | 100k | 0.01 | 0.01 | estimate | [Link](https://www.tme.eu/en/katalog/?search=RC0603FR-07100KL) |
-| 2 | 0805 SMD | LED | any colour | 0.10 | 0.20 | estimate | [Link](https://www.tme.eu/en/katalog/?search=LED%200805) |
-| 1 | - | Charger IC | BQ24074 | 2.86 | 2.86 | TME (RGTT, 1 pc) | [Link](https://www.tme.eu/en/katalog/?search=BQ24074RGTT) |
-| 1 | - | DAC IC | PCM5102A | 3.50 | 3.50 | estimate | [Link](https://www.tme.eu/en/katalog/?search=PCM5102APWR) |
-| 1 | - | Headphone amp IC | TPA6132A2 | 2.00 | 2.00 | estimate | [Link](https://www.tme.eu/en/katalog/?search=TPA6132A2RTER) |
-| 1 | - | 3.3V regulator | AP2112K-3.3 | 0.40 | 0.40 | estimate | [Link](https://www.tme.eu/en/katalog/?search=AP2112K-3.3TRG1) |
-| 1 | - | microSD socket | Molex 47219-2001 | 2.00 | 2.00 | estimate | [Link](https://www.tme.eu/en/katalog/?search=47219-2001) |
-| 1 | - | 3.5mm jack | PJ-320D-4A | 0.50 | 0.50 | estimate | [Link](https://a.aliexpress.com/_bMjBiY6C) |
-| 1 | - | Battery connector | JST PH 2-pin angled | 0.15 | 0.15 | estimate | [Link](https://www.tme.eu/en/katalog/?search=S2B-PH-K-S) |
-| 5 | - | Push button | PTS810 | 0.20 | 1.00 | estimate | [Link](https://www.tme.eu/en/katalog/?search=PTS810) |
-| 1 | - | Microcontroller board | ESP32-C3 SuperMini | 3.00 | 3.00 | estimate | [Link](https://a.aliexpress.com/_bMYE5Gao) |
-| 1 | 0.91" | OLED display | 128x32 I2C SSD1306 | 2.50 | 2.50 | estimate | [Link](https://a.aliexpress.com/_bNqur700) |
-| 1 | - | Battery | LiPo 3.7V 900mAh, protected, JST PH 2.0 | 8.00 | 8.00 | estimate | [Link](https://a.aliexpress.com/_bM24Duwg) |
-| 1 | - | PCB | JLCPCB order | 13.00 | 13.00 | your price | - |
+| Qty | Size     | Type                  | Value / part                            | Unit USD | Total USD | Price basis      | Link                                                           |
+| --: | -------- | --------------------- | --------------------------------------- | -------: | --------: | ---------------- | -------------------------------------------------------------- |
+|   4 | 0603 SMD | Capacitor             | 100nF                                   |     0.02 |      0.08 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=CL10B104KB8NNNC)  |
+|   8 | 0603 SMD | Capacitor             | 1uF                                     |     0.03 |      0.24 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=CL10B105KA8NNNC)  |
+|   6 | 0603 SMD | Capacitor             | 2.2uF                                   |     0.05 |      0.30 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=CL10B225KO8NNNC)  |
+|   2 | 0603 SMD | Capacitor             | 4.7uF                                   |     0.06 |      0.12 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=CL10A475KO8NNNC)  |
+|   5 | 0603 SMD | Capacitor             | 10uF                                    |     0.08 |      0.40 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=CL10A106KP8NNNC)  |
+|   3 | 0603 SMD | Resistor              | 1.5k                                    |     0.01 |      0.03 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=RC0603FR-071K5L)  |
+|   1 | 0603 SMD | Resistor              | 2k (charge current)                     |     0.01 |      0.01 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=RC0603FR-072KL)   |
+|   1 | 0603 SMD | Resistor              | 2.2k                                    |     0.01 |      0.01 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=RC0603FR-072K2L)  |
+|   3 | 0603 SMD | Resistor              | 4.7k                                    |     0.01 |      0.03 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=RC0603FR-074K7L)  |
+|   9 | 0603 SMD | Resistor              | 10k                                     |     0.01 |      0.09 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=RC0603FR-0710KL)  |
+|   1 | 0603 SMD | Resistor              | 22k                                     |     0.01 |      0.01 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=RC0603FR-0722KL)  |
+|   1 | 0603 SMD | Resistor              | 100k                                    |     0.01 |      0.01 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=RC0603FR-07100KL) |
+|   2 | 0805 SMD | LED                   | any colour                              |     0.10 |      0.20 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=LED%200805)       |
+|   1 | -        | Charger IC            | BQ24074                                 |     2.86 |      2.86 | TME (RGTT, 1 pc) | [Link](https://www.tme.eu/en/katalog/?search=BQ24074RGTT)      |
+|   1 | -        | DAC IC                | PCM5102A                                |     3.50 |      3.50 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=PCM5102APWR)      |
+|   1 | -        | Headphone amp IC      | TPA6132A2                               |     2.00 |      2.00 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=TPA6132A2RTER)    |
+|   1 | -        | 3.3V regulator        | AP2112K-3.3                             |     0.40 |      0.40 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=AP2112K-3.3TRG1)  |
+|   1 | -        | microSD socket        | Molex 47219-2001                        |     2.00 |      2.00 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=47219-2001)       |
+|   1 | -        | 3.5mm jack            | PJ-320D-4A                              |     0.50 |      0.50 | estimate         | [Link](https://a.aliexpress.com/_bMjBiY6C)                     |
+|   1 | -        | Battery connector     | JST PH 2-pin angled                     |     0.15 |      0.15 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=S2B-PH-K-S)       |
+|   5 | -        | Push button           | PTS810                                  |     0.20 |      1.00 | estimate         | [Link](https://www.tme.eu/en/katalog/?search=PTS810)           |
+|   1 | -        | Microcontroller board | ESP32-C3 SuperMini                      |     3.00 |      3.00 | estimate         | [Link](https://a.aliexpress.com/_bMYE5Gao)                     |
+|   1 | 0.91"    | OLED display          | 128x32 I2C SSD1306                      |     2.50 |      2.50 | estimate         | [Link](https://a.aliexpress.com/_bNqur700)                     |
+|   1 | -        | Battery               | LiPo 3.7V 900mAh, protected, JST PH 2.0 |     8.00 |      8.00 | estimate         | [Link](https://a.aliexpress.com/_bM24Duwg)                     |
+|   1 | -        | PCB                   | JLCPCB order                            |    13.00 |     13.00 | your price       | -                                                              |
 
 **Subtotal: $40.44**
