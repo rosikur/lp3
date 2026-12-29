@@ -96,27 +96,23 @@ OK bye!
 | 3 | - | microSD socket | Molex 47219-2001 | 1.897 | 5.69 | TME incl. 19% VAT | [Link](https://www.tme.eu/en/katalog/?search=MX-47219-2001) |
 | 25 | - | Push button | PTS810 | 0.496 | 12.41 | TME incl. 19% VAT | [Link](https://www.tme.eu/en/katalog/?search=PTS810SJM250SMTRLF) |
 | 1 | - | Shipping | TME transport | 10.058 | 10.06 | TME incl. 19% VAT | - |
-| 1 | - | Rounding | TME currency rounding | - | -0.01 | - | - |
-| 1 | - | Battery | LiPo 3.7V 900mAh 703040 (4-pack) | 12.85 | 12.85 | AliExpress | - |
-| 2 | - | Microcontroller board | ESP32-C3 SuperMini | 3.69 | 7.38 | AliExpress | - |
-| 2 | - | OLED display | 128x32 I2C | 2.58 | 5.16 | AliExpress | - |
-| 1 | - | Audio jack | 3.5mm (PJ-320D type) | 5.53 | 5.53 | AliExpress | - |
+| 1 | - | Battery | LiPo 3.7V 900mAh 703040 (4-pack) | 12.85 | 12.85 | AliExpress - link is a search, not the exact listing | [Link](https://www.aliexpress.com/wholesale?SearchText=703040%20900mAh%20lipo%204pcs) |
+| 2 | - | Microcontroller board | ESP32-C3 SuperMini | 3.69 | 7.38 | AliExpress - link is a search, not the exact listing | [Link](https://www.aliexpress.com/wholesale?SearchText=ESP32-C3%20SuperMini) |
+| 2 | - | OLED display | 128x32 I2C | 2.58 | 5.16 | AliExpress - link is a search, not the exact listing | [Link](https://www.aliexpress.com/wholesale?SearchText=0.91%20OLED%20128x32%20I2C) |
+| 1 | - | Audio jack | 3.5mm (PJ-320D type) | 5.53 | 5.53 | AliExpress - link is a search, not the exact listing | [Link](https://www.aliexpress.com/wholesale?SearchText=PJ-320D) |
 | 1 | - | Shipping | AliExpress battery shipping | 11.10 | 11.10 | AliExpress | - |
-| 1 | - | Import charges | AliExpress estimate | 18.66 | 18.66 | AliExpress | - |
-| 1 | - | Discount | AliExpress coins | -0.43 | -0.43 | AliExpress | - |
+| 1 | - | Import charges | Import tax and fees | 18.66 | 18.66 | AliExpress | - |
 | 5 | - | PCB | JLCPCB prototype (5 pcs) | 2.60 | 13.00 | JLCPCB | - |
-| 1 | - | Stencil | JLCPCB SMT stencil | 7.22 | 7.22 | JLCPCB | - |
+| 1 | - | Stencil | JLCPCB SMT stencil | 7.22 | 7.22 | JLCPCB | [Link](https://jlcpcb.com/pcb-stencil) |
 | 1 | - | Shipping | JLCPCB estimate | 22.04 | 22.04 | JLCPCB | - |
 | 1 | - | DAC IC | PCM5102APWR | 3.50 | 3.50 | NOT ORDERED YET - estimate | [Link](https://www.mouser.de/en/ProductDetail/Texas-Instruments/PCM5102APWR?qs=E2%2FxqS9xjzrfECkwEYoiyg%3D%3D) |
 | 1 | - | Headphone amp IC | TPA6132A2RTER | 2.00 | 2.00 | NOT ORDERED YET - estimate | [Link](https://www.tme.eu/en/katalog/?search=TPA6132A2RTER) |
 | 1 | - | Battery connector | JST S2B-PH-K-S | 0.15 | 0.15 | NOT ORDERED YET - estimate | [Link](https://www.tme.eu/en/katalog/?search=S2B-PH-K-S) |
 
-| Cost summary | Total USD |
-| --- | ---: |
-| TME total | 75.93 |
-| AliExpress total | 60.25 |
-| JLCPCB total | 42.26 |
-| Carts total | 178.44 |
-| Not ordered yet (estimate) | 5.65 |
-| **Grand total** | **184.09** |
-| EUR to USD rate used | 1.07 (approximate) |
+| Cost summary | Total USD | Note |
+| --- | ---: | --- |
+| TME total | 75.93 | Paid in EUR, converted at 1.07 |
+| AliExpress total | 60.25 | After $0.43 coin discount |
+| JLCPCB total | 42.26 | - |
+| Carts total | 178.44 | - |
+| **Grand total** | **184.09** | - |
