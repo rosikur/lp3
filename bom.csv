@@ -29,9 +29,9 @@
 5,-,PCB,JLCPCB prototype (5 pcs),2.60,13.00,JLCPCB,
 1,-,Stencil,JLCPCB SMT stencil,7.22,7.22,JLCPCB,
 1,-,Shipping,JLCPCB estimate,22.04,22.04,JLCPCB,
-1,-,DAC IC,PCM5102APWR,3.50,3.50,NOT ORDERED YET - estimate,
-1,-,Headphone amp IC,TPA6132A2RTER,2.00,2.00,NOT ORDERED YET - estimate,
-1,-,Battery connector,JST S2B-PH-K-S,0.15,0.15,NOT ORDERED YET - estimate,
+1,-,DAC IC,PCM5102APWR,3.50,3.50,NOT ORDERED YET - estimate,https://www.mouser.de/en/ProductDetail/Texas-Instruments/PCM5102APWR?qs=E2%2FxqS9xjzrfECkwEYoiyg%3D%3D
+1,-,Headphone amp IC,TPA6132A2RTER,2.00,2.00,NOT ORDERED YET - estimate,https://www.tme.eu/en/katalog/?search=TPA6132A2RTER
+1,-,Battery connector,JST S2B-PH-K-S,0.15,0.15,NOT ORDERED YET - estimate,https://www.tme.eu/en/katalog/?search=S2B-PH-K-S
 ,,,TME total,,75.93,,
 ,,,AliExpress total,,60.25,,
 ,,,JLCPCB total,,42.26,,
